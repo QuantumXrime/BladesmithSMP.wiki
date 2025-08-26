@@ -1,8 +1,6 @@
-# Home 
-- [Welcome!](https://github.com/QuantumXrime/BladesmithSMP/wiki#welcome-to-bladesmithsmp-wiki)
-- [Quick Links](https://github.com/QuantumXrime/BladesmithSMP/wiki/Quick-Links)
+# [Home](https://github.com/QuantumXrime/BladesmithSMP/wiki) 
 
-# Getting Started
+# [Getting Started](https://github.com/QuantumXrime/BladesmithSMP/wiki/Getting-Started)
 - [Discord](https://github.com/QuantumXrime/BladesmithSMP/wiki/Discord)
 - [NPC's](https://github.com/QuantumXrime/BladesmithSMP/wiki/NPC's)
 - [Ranks](https://github.com/QuantumXrime/BladesmithSMP/wiki/Ranks)
