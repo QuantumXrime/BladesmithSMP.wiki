@@ -7,5 +7,5 @@ This wiki contains guides, server information, and everything you need to get st
 - [Getting Started](./Getting-Started.md)
 - [Ranks](./Ranks.md)
 - [Loot Crates](./Crates.md)
-- [PvP & Kits](./PvP-and-Kits.md)
+- [PvP & Kits](./PvP-and-PVP-Kits.md)
 - [Discord Integration](./Discord.md)
