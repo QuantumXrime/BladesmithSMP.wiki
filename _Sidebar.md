@@ -1,5 +1,5 @@
 # Home 
-- [Welcome!](https://github.com/QuantumXrime/BladesmithSMP/wiki#welcome-to-bladesmithsmp)
+- [Welcome!](https://github.com/QuantumXrime/BladesmithSMP/wiki#welcome-to-bladesmithsmp-wiki)
 - [Quick Links](https://github.com/QuantumXrime/BladesmithSMP/wiki/Quick-Links)
 
 # Getting Started
