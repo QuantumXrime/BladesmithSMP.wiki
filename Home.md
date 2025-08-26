@@ -9,9 +9,9 @@ BladesmithSMP is completely **free-to-play**, with **no pay-to-win mechanics**. 
 
 ## 🌟 Special Thanks
 BladesmithSMP wouldn’t be possible without the dedication and support of our team:  
-- **Developer**: *Samsam33* — for coding, fixes, and bringing new features to life.  
-- **Community Manager**: *GooseProtocol* — for keeping the community welcoming and engaged.  
-- **Host**: *LRMTheBoss* — for providing reliable hosting and server stability.  
+- **Developer**: *Samsam33* for coding, fixes, and bringing new features to life.  
+- **Community Manager**: *GooseProtocol* for keeping the community welcoming and engaged.  
+- **Host**: *LRMTheBoss* for providing reliable hosting and server stability.  
 
 Together, this team ensures the server is always evolving and enjoyable for everyone.  
 
