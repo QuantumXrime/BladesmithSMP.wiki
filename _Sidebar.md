@@ -1,3 +1,7 @@
+# Home 
+- [Welcome!](https://github.com/QuantumXrime/BladesmithSMP/wiki#welcome-to-bladesmithsmp)
+- [Quick Links](https://github.com/QuantumXrime/BladesmithSMP/wiki/Quick-Links)
+
 # Getting Started
 - [Discord](https://github.com/QuantumXrime/BladesmithSMP/wiki/Discord)
 - [NPC's](https://github.com/QuantumXrime/BladesmithSMP/wiki/NPC's)
@@ -8,7 +12,3 @@
 - [Leaderboards](https://github.com/QuantumXrime/BladesmithSMP/wiki/Leaderboards)
 - [PVP](https://github.com/QuantumXrime/BladesmithSMP/wiki/PVP-&-PVP-Kits)
 - [Factories](https://github.com/QuantumXrime/BladesmithSMP/wiki/Factories)
-
-# Home 
-- [Welcome!](https://github.com/QuantumXrime/BladesmithSMP/wiki#welcome-to-bladesmithsmp)
-- [Quick Links](https://github.com/QuantumXrime/BladesmithSMP/wiki/Quick-Links)
