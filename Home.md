@@ -6,6 +6,6 @@ This wiki contains guides, server information, and everything you need to get st
 ## Quick Links
 - [Getting Started](./Getting-Started.md)
 - [Ranks](./Ranks.md)
-- [Loot Crates](./Loot-Crates.md)
+- [Loot Crates](./Crates.md)
 - [PvP & Kits](./PvP-and-Kits.md)
 - [Discord Integration](./Discord.md)
