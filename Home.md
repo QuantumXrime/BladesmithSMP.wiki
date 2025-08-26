@@ -4,7 +4,7 @@
 This wiki contains guides, server information, and everything you need to get started.
 
 ## Quick Links
-- [Getting Started](./Getting-Started.md)
+- [Getting Started](https://github.com/QuantumXrime/BladesmithSMP/wiki/Getting-Started)
 - [Ranks](./Ranks.md)
 - [Loot Crates](./Crates.md)
 - [PvP & Kits](./PvP-and-PVP-Kits.md)
