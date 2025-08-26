@@ -18,4 +18,4 @@ Together, this team ensures the server is always evolving and enjoyable for ever
 ---
 
 ## 🚀 Get Started
-Head over to the [Getting Started](./Getting-Started.md) page to learn how to join the server and begin your adventure!  
+Head over to the [Getting Started](https://github.com/QuantumXrime/BladesmithSMP/wiki/Getting-Started) page to learn how to join the server and begin your adventure!  
