@@ -9,3 +9,4 @@ This wiki contains guides, server information, and everything you need to get st
 - [Loot Crates](https://github.com/QuantumXrime/BladesmithSMP/wiki/Crates)
 - [PvP & Kits](https://github.com/QuantumXrime/BladesmithSMP/wiki/PVP-&-PVP-Kits)
 - [Discord Integration](https://github.com/QuantumXrime/BladesmithSMP/wiki/Discord)
+- [Jobs](https://github.com/QuantumXrime/BladesmithSMP/wiki/Jobs)
