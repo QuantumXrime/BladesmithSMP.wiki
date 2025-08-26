@@ -7,5 +7,5 @@ This wiki contains guides, server information, and everything you need to get st
 - [Getting Started](https://github.com/QuantumXrime/BladesmithSMP/wiki/Getting-Started)
 - [Ranks](./Ranks.md)
 - [Loot Crates](https://github.com/QuantumXrime/BladesmithSMP/wiki/Crates)
-- [PvP & Kits](./PvP-and-PVP-Kits.md)
+- [PvP & Kits](https://github.com/QuantumXrime/BladesmithSMP/wiki/PVP-&-PVP-Kits)
 - [Discord Integration](https://github.com/QuantumXrime/BladesmithSMP/wiki/Discord)
