@@ -4,23 +4,6 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-## 📌 Table of Contents
-
-- [Blacksmith Quests (59)](#blacksmith-quests)
-- [Mining Quests (87)](#mining-quests)
-- [Lumberjack Quests (27)](#lumberjack-quests)
-- [Farming Quests (36)](#farming-quests)
-- [Fishing Quests (15)](#fishing-quests)
-- [Hunter Quests (108)](#hunter-quests)
-- [Crafting Quests (44)](#crafting-quests)
-- [Building Quests (67)](#building-quests)
-- [Digging Quests (33)](#digging-quests)
-- [Enchanting Quests (10)](#enchanting-quests)
-- [Brewing Quests (3)](#brewing-quests)
-- [Misc Quests (13)](#misc-quests)
-
----
-
 ### ⚒️ Blacksmith Quests 🪓⚔️🔨
 
 <details>
