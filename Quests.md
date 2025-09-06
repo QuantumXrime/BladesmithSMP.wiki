@@ -92,7 +92,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="mining-quests"></a>Mining Quests
+### ⛏️ Mining Quests 🪨💎⛏️
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -191,7 +191,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="lumberjack-quests"></a>Lumberjack Quests
+### 🌲 Lumberjack Quests → 🌲🪓🪵
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -230,7 +230,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="farming-quests"></a>Farming Quests
+### 🌾 Farming Quests → 🌽🥔🌻
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -278,7 +278,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="fishing-quests"></a>Fishing Quests
+### 🎣 Fishing Quests → 🎣🐟🐠
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -305,7 +305,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="hunter-quests"></a>Hunter Quests
+### 🏹 Hunter Quests → 🦌🏹🧟
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -425,7 +425,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="crafting-quests"></a>Crafting Quests
+### 🧵 Crafting Quests → 🧵🪡📦
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -481,7 +481,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="building-quests"></a>Building Quests
+### 🏗️ Building Quests → 🧱🏰🏗️
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -560,7 +560,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="digging-quests"></a>Digging Quests
+### 🕳️ Digging Quests → 🕳️🪣🪠
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -605,7 +605,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="enchanting-quests"></a>Enchanting Quests
+### ✨ Enchanting Quests → ✨📖🔮
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -627,7 +627,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="brewing-quests"></a>Brewing Quests
+### 🧪 Brewing Quests → 🧪☠️🥤
 
 <details>
 <summary><strong>Show quests</strong></summary>
@@ -642,7 +642,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="misc-quests"></a>Misc Quests
+### 🎲 Misc Quests → 🎲🎯🌀
 
 <details>
 <summary><strong>Show quests</strong></summary>
