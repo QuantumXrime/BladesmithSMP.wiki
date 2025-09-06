@@ -1,24 +1,44 @@
-# Getting Started
+# 🏰 Getting Started with **BladesmithSMP**
 
-## Server Info
-- **Server Name**: BladesmithSMP
-- **Version**: 1.21.7
-- **Type**: Survival
-- **Hosting Location**: Kentucky, USA
+Welcome to the world of **BladesmithSMP** — a community-driven survival server where fairness and fun come first. ✨  
 
-## How to Join
-- **Java Players**: Connect directly via the server IP (Coming Soon).  
-- **Bedrock Players**: Join using Geyser supported IP (Coming Soon).  
+---
 
-### Once in the server 
-- Open discord
-- Start a DM message with the BladesmithSMP bot within the NPB server
-- send **only** the ID that the game client gives you 
-- Reconnect to the server
+## 🌐 Server Info
+- 🏷️ **Name**: BladesmithSMP  
+- 📦 **Version**: **1.21.8**  
+- 🗡️ **Type**: Survival  
+- 📍 **Location**: Kentucky, USA  
 
-Once you send the ID you should have linked your minecraft account with the discord bot system, you should be able to join the server and start your adventure! 
+---
 
-## Rules
-- Respect other players.  
-- No cheating, hacking, or exploiting.  
-- Play fair — remember, this is a zero pay-to-win server.  
+## 🔑 How to Join
+
+### ☕ Java Edition
+- Connect directly via the **server IP** (📌 Coming Soon).
+
+### 📱 Bedrock Edition
+- Join through the **Geyser supported IP** (📌 Coming Soon).
+
+---
+
+## 🔗 Linking Your Account
+To play, you must link your Minecraft account with our Discord bot system:
+
+1. ✅ Join our [Discord Server](https://discord.gg/nopanicbutton).  
+2. 📲 Open Discord and **start a DM** with the **BladesmithSMP Bot** inside the NPB server.  
+3. 💬 Send **only the ID** provided by the game client.  
+4. 🔄 Reconnect to the server.  
+
+🎉 Once complete, your **Minecraft account will be linked**, and you’ll be ready to begin your adventure!  
+
+---
+
+## 📜 Rules
+- 🤝 **Respect other players** — kindness first.  
+- 🚫 **No cheating, hacking, or exploiting** — keep it fair.  
+- 💎 **Zero pay-to-win** — skill and creativity win the day.  
+
+---
+
+✨ That’s it — jump in, survive, build, and thrive with the BladesmithSMP community!
