@@ -4,6 +4,29 @@ We have a **wide range of NPCs** within the server! Each one offers something un
 
 ---
 
+## 📌 Table of Contents
+- [🎁 Rewards](#-rewards)
+- [🪙 Coin Shop](#-coin-shop)
+  - [🏪 Shop](#-shop)
+- [🚀 Warps](#-warps)
+- [📖 Server Guide](#-server-guide)
+- [📈 Levels](#-levels)
+- [👷 Jobs](#-jobs)
+- [🗺️ Quests](#-quests)
+- [🏆 Leaderboards](#-leaderboards)
+- [🏭 Factories](#-factories)
+- [⚔️ Skills](#️-skills)
+- [🎨 Cosmetics](#-cosmetics)
+- [🌐 Player Warps](#-player-warps)
+- [🛒 Auction](#-auction)
+- [📅 Daily Quests](#-daily-quests)
+- [🎁 Kits](#-kits)
+- [⚒️ Tool Skins](#️-tool-skins)
+- [🏷️ Tags](#-tags)
+- [🎲 Lottery](#-lottery)
+
+---
+
 ## 🎁 Rewards
 Get **random rewards** just by interacting with this NPC!  
 
