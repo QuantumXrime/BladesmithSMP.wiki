@@ -62,7 +62,8 @@ Admin-set server warps to quickly move around! Examples:
 - 🏰 Spawn  
 - ⚔️ Arena  
 - 🎁 Crates  
-- 🌍 Other Worlds  
+- 🌍 Different Worlds  
+- 🏚️ Dungeons  
 
 <img width="344" height="185" alt="Warps NPC" src="https://github.com/user-attachments/assets/180ecf40-b7c3-4baf-bea9-86b01c4fc564" />
 
