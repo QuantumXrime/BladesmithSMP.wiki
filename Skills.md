@@ -9,6 +9,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 <details>
 <summary><strong>Show Mining</strong></summary>
 
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
+
 ### 🔹 Regular Abilities
 - Lucky Miner  
 - Miner  
@@ -26,6 +28,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 ## 🌾 Farming
 <details>
 <summary><strong>Show Farming</strong></summary>
+
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
 
 ### 🔹 Regular Abilities
 - Bountiful Harvest  
@@ -45,6 +49,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 <details>
 <summary><strong>Show Foraging</strong></summary>
 
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
+
 ### 🔹 Regular Abilities
 - Lumberjack  
 - Forager  
@@ -62,6 +68,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 ## 🎣 Fishing
 <details>
 <summary><strong>Show Fishing</strong></summary>
+
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
 
 ### 🔹 Regular Abilities
 - Lucky Catch  
@@ -81,6 +89,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 <details>
 <summary><strong>Show Excavation</strong></summary>
 
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
+
 ### 🔹 Regular Abilities
 - Bigger Scoop  
 - Excavator  
@@ -98,6 +108,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 ## 🏹 Archery
 <details>
 <summary><strong>Show Archery</strong></summary>
+
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
 
 ### 🔹 Regular Abilities
 - Retrieval  
@@ -117,6 +129,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 <details>
 <summary><strong>Show Defense</strong></summary>
 
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
+
 ### 🔹 Regular Abilities
 - Shielding  
 - Defender  
@@ -134,6 +148,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 ## ⚔️ Fighting
 <details>
 <summary><strong>Show Fighting</strong></summary>
+
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
 
 ### 🔹 Regular Abilities
 - Parry  
@@ -153,6 +169,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 <details>
 <summary><strong>Show Agility</strong></summary>
 
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
+
 ### 🔹 Regular Abilities
 - Light Fall  
 - Jumper  
@@ -171,6 +189,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 <details>
 <summary><strong>Show Alchemy</strong></summary>
 
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
+
 ### 🔹 Regular Abilities
 - Alchemist  
 - Brewer  
@@ -188,6 +208,8 @@ Each one has unique **regular abilities** and sometimes a special **mana ability
 ## ✨ Enchanting
 <details>
 <summary><strong>Show Enchanting</strong></summary>
+
+> ℹ️ **Where to read more:** Full ability descriptions are available at the **Skills NPC** in **Spawn**.
 
 ### 🔹 Regular Abilities
 - Xp Convert  
