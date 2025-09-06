@@ -37,7 +37,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Craft`, `Repair`, `Smelt`
+**Primary Actions:**  `Craft`, `Repair`, `Smelt`
 
 
 **Top Earners (examples):**
@@ -66,7 +66,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Brew`
+**Primary Actions:**  `Brew`
 
 
 **Top Earners (examples):**
@@ -93,7 +93,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 100 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Place`
+**Primary Actions:**  `Place`
 
 
 **Top Earners (examples):**
@@ -120,7 +120,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Craft`
+**Primary Actions:**  `Craft`
 
 
 **Top Earners (examples):**
@@ -147,7 +147,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Break`
+**Primary Actions:**  `Break`
 
 
 **Top Earners (examples):**
@@ -174,7 +174,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Explore`
+**Primary Actions:**  `Explore`
 
 
 **Top Earners (examples):**
@@ -201,7 +201,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Breed`, `Break`, `Place`
+**Primary Actions:**  `Breed`, `Break`, `Place`
 
 
 **Top Earners (examples):**
@@ -232,7 +232,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Fish`
+**Primary Actions:**  `Fish`
 
 
 **Top Earners (examples):**
@@ -259,7 +259,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Tame`, `Kill`
+**Primary Actions:**  `Tame`, `Kill`
 
 
 **Top Earners (examples):**
@@ -287,7 +287,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Break`, `Place`
+**Primary Actions:**  `Break`, `Place`
 
 
 **Top Earners (examples):**
@@ -315,7 +315,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `TNTBreak`, `Break`, `Place`, `Smelt`
+**Primary Actions:**  `TNTBreak`, `Break`, `Place`, `Smelt`
 
 
 **Top Earners (examples):**
@@ -346,7 +346,7 @@ Choose a job to **earn money, points, and experience** while you play. All jobs 
 **Max Level:** 200 • **Daily Quests:** 1 • **Rejoin Cooldown:** 10 min
 
 
-**Primary Actions:** `Gui`, `Shear`, `Breed`
+**Primary Actions:**  `Shear`, `Breed`
 
 
 **Top Earners (examples):**
