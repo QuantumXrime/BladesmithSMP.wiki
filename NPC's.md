@@ -7,7 +7,7 @@ We have a **wide range of NPCs** within the server! Each one offers something un
 ## 📌 Table of Contents
 - [🎁 Rewards](#-rewards)
 - [🪙 Coin Shop](#-coin-shop)
-  - [🏪 Shop](#-shop)
+- [🏪 Shop](#-shop)
 - [🚀 Warps](#-warps)
 - [📖 Server Guide](#-server-guide)
 - [📈 Levels](#-levels)
