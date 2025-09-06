@@ -647,10 +647,10 @@
 
 
 - **Misc Quest ▪ 1 Hour** — Playtime 1  — Rewards: $200 + 2 coins
+- **Misc Quest ▪ 5 Hours** — Playtime 1  — Rewards: $200 + 2 coins
 - **Misc Quest ▪ 10 Hours** — Playtime 1  — Rewards: $200 + 2 coins
 - **Misc Quest ▪ 1000 Blocks** — Walking 1  — Rewards: $200 + 2 coins
 - **Misc Quest ▪ 20000 Blocks** — Walking 1  — Rewards: $200 + 2 coins
-- **Misc Quest ▪ 5 Hours** — Playtime 1  — Rewards: $200 + 2 coins
 - **Misc Quest ▪ 5000 Blocks** — Walking 1  — Rewards: $200 + 2 coins
 - **Misc Quest ▪ Empty Lava Bucket** — Bucketempty 10  — Rewards: $250 + 3 coins
 - **Misc Quest ▪ Empty Lava Bucket II** — Bucketempty 25  — Rewards: $500 + 3 coins
