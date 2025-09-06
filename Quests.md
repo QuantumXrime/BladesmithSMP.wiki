@@ -21,7 +21,7 @@ Complete tasks such as **crafting, gathering, slaying mobs, and exploring** to e
 
 ---
 
-### <a name="blacksmith-quests"></a>Blacksmith Quests
+### ⚒️ Blacksmith Quests 🪓⚔️🔨
 
 <details>
 <summary><strong>Show quests</strong></summary>
